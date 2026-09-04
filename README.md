@@ -1,4 +1,4 @@
-# Fullstack Auth & E-commerce App
+# Home Goods E-commerce App
 
 Đây là một ứng dụng fullstack gồm 2 phần: backend Express.js + MySQL và frontend React + Vite. Dự án tập trung vào hệ thống đăng ký/đăng nhập an toàn, xác thực bằng JWT, phân quyền theo vai trò và các chức năng mua hàng cơ bản như xem sản phẩm, giỏ hàng, đặt hàng, theo dõi đơn hàng.
 
